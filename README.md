@@ -1,1 +1,1 @@
-buy and sell in kenya
+.buy and sell in kenya
